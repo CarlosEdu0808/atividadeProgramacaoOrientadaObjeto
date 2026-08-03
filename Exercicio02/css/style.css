@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #064e3b;
+  color: #ecfdf5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #065f46;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 450px;
+  border: 1px solid #047857;
+}
+
+h1 {
+  font-size: 1.5rem;
+  color: #34d399;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: #a7f3d0;
+  line-height: 1.5;
+}
+
+strong {
+  color: #34d399;
+}
